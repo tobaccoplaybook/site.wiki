@@ -40,3 +40,24 @@ npm start
 ```
 
 and then open http://127.0.0.1:8181 in Chrome/Firefox.
+
+
+# Update the system
+
+When the developer updates code, you can "pull" it down.
+
+1. Open a terminal and navigate to your "site" directory:
+```
+cd /home/editor/playbook/site
+```
+
+2. update
+```
+git pull origin master
+```
+
+3. make sure you have installed all dependencies
+```
+npm install
+```
+
