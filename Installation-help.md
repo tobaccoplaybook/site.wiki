@@ -19,14 +19,23 @@ NODE:v7.10.1, NPM:4.2.0
 3. type
 
     cd /home/editor/Documents/
+
     cp -r playbook playbook-bak
+
     rm -rf playbook
+
     mkdir playbook
+
     cd playbook
+
     git clone https://github.com/tobaccoplaybook/site.git
+
     git clone https://github.com/tobaccoplaybook/content.git
+
     cd site
+
     npm install
+
 
 4. Now, try to run the system.
 
